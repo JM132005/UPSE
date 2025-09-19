@@ -40,6 +40,14 @@
         "env": []
     },
     {
+        "id": "d8fa937254b15936",
+        "type": "tab",
+        "label": "Flujo 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "f214c58faa21abae",
         "type": "ui-base",
         "name": "My Dashboard",
@@ -2360,5 +2368,50 @@
                 "randomZ"
             ]
         ]
+    },
+    {
+        "id": "842ec9a3b39b99bd",
+        "type": "inject",
+        "z": "d8fa937254b15936",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Hola Mundo",
+        "payloadType": "str",
+        "x": 200,
+        "y": 180,
+        "wires": [
+            [
+                "0df423c49865ca75"
+            ]
+        ]
+    },
+    {
+        "id": "0df423c49865ca75",
+        "type": "debug",
+        "z": "d8fa937254b15936",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 430,
+        "y": 180,
+        "wires": []
     }
 ]
